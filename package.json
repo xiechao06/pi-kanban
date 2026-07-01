@@ -1,0 +1,28 @@
+{
+  "name": "pi-kanban",
+  "version": "0.1.0",
+  "description": "TUI Kanban board for GitHub Issues — status, priority, timepoints, due dates",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "kanban",
+    "github",
+    "issues",
+    "project-management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "index.ts",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
